@@ -1,7 +1,7 @@
 """Modul transaksi - view.py: tampilan kasir untuk transaksi penjualan."""
 import utils
-from barang import core as barang_core
-from transaksi_detail import core as detail_core
+from Barang import core as barang_core
+from Transaksi_Detail import core as detail_core
 from . import core
 
 

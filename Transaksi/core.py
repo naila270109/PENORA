@@ -2,7 +2,7 @@
 import datetime
 
 import utils
-from transaksi_detail import core as detail_core
+from Transaksi_Detail import core as detail_core
 
 TABEL = "transaksi"
 

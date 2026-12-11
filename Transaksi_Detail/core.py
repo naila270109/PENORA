@@ -1,6 +1,6 @@
 """Modul transaksi_detail - core.py: barang yang dibeli di tiap transaksi."""
 import utils
-from barang import core as barang_core
+from Barang import core as barang_core
 
 TABEL = "transaksi_detail"
 
@@ -70,7 +70,7 @@ def simpan_item(id_transaksi, item):
 
 def _hitung_ulang_transaksi(id_transaksi):
     # Import di dalam fungsi untuk menghindari import melingkar dengan transaksi.core
-    from transaksi import core as transaksi_core
+    from Transaksi import core as transaksi_core
     transaksi_core.hitung_ulang(id_transaksi)
 
 

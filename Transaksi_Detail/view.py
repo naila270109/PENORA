@@ -1,6 +1,6 @@
 """Modul transaksi_detail - view.py: tampilan detail barang per transaksi."""
 import utils
-from barang import core as barang_core
+from Barang import core as barang_core
 from . import core
 
 

@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "id_kategori": 1,
+    "nama_barang": "Pensil 2B",
+    "deskripsi": "Pensil kayu 2B",
+    "satuan": "pcs",
+    "harga_dasar": 3000,
+    "stok": 100,
+    "best_seller": true,
+    "active": true
+  }
+]

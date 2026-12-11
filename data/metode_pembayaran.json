@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "keterangan": "Tunai",
+    "beban_persen": 0
+  },
+  {
+    "id": 2,
+    "keterangan": "Transfer",
+    "beban_persen": 0
+  }
+]
