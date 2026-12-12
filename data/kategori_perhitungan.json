@@ -1,10 +1,14 @@
 [
   {
     "id": 1,
-    "keterangan": "Harga Jual"
+    "keterangan": "Harga Dasar"
   },
   {
     "id": 2,
-    "keterangan": "Diskon"
+    "keterangan": "Markup Channel"
+  },
+  {
+    "id": 3,
+    "keterangan": "Struk Diskon"
   }
 ]

@@ -1,7 +1,32 @@
 [
   {
     "id": 1,
+    "nama_kategori": "Buku dan Kertas",
+    "is_barang": true
+  },
+  {
+    "id": 2,
     "nama_kategori": "Alat Tulis",
+    "is_barang": true
+  },
+  {
+    "id": 3,
+    "nama_kategori": "Alat Gambar dan Warna",
+    "is_barang": true
+  },
+  {
+    "id": 4,
+    "nama_kategori": "Alat Sekolah",
+    "is_barang": true
+  },
+  {
+    "id": 5,
+    "nama_kategori": "Alat Kantor",
+    "is_barang": true
+  },
+  {
+    "id": 6,
+    "nama_kategori": "Kemasan",
     "is_barang": true
   }
 ]

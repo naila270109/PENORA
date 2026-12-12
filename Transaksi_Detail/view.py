@@ -1,11 +1,11 @@
 """Modul transaksi_detail - view.py: tampilan detail barang per transaksi."""
 import utils
-from Barang import core as barang_core
+from Barang import core as Barang_core
 from . import core
 
 
 def _nama_barang(id_barang):
-    barang = barang_core.cari_by_id(id_barang)
+    barang = Barang_core.cari_by_id(id_barang)
     return barang["nama_barang"] if barang else f"Barang #{id_barang}"
 
 
@@ -35,7 +35,7 @@ def tampilkan_per_transaksi():
 def form_tambah():
     id_transaksi = utils.baca_angka("ID transaksi", minimal=1)
     utils.cetak_tabel("Barang Aktif", [("ID", "id"), ("Nama", "nama_barang"), ("Stok", "stok")],
-                      barang_core.tampil_aktif())
+                      Barang_core.tampil_aktif())
     id_barang = utils.baca_angka("ID barang", minimal=1)
     qty = utils.baca_angka("Jumlah", minimal=1)
     berhasil, pesan = core.tambah_item(id_transaksi, id_barang, qty)

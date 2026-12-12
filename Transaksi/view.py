@@ -1,6 +1,6 @@
 """Modul transaksi - view.py: tampilan kasir untuk transaksi penjualan."""
 import utils
-from Barang import core as barang_core
+from Barang import core as Barang_core
 from Transaksi_Detail import core as detail_core
 from . import core
 
@@ -46,7 +46,7 @@ def cetak_struk(id_transaksi):
     print(f"Jenis   : {_keterangan('kategori_penjualan', transaksi['id_kategori_penjualan'])}")
     print("-" * 46)
     for detail in detail_core.tampil_by_transaksi(id_transaksi):
-        barang = barang_core.cari_by_id(detail["id_barang"])
+        barang = Barang_core.cari_by_id(detail["id_barang"])
         nama = barang["nama_barang"] if barang else f"Barang #{detail['id_barang']}"
         print(nama)
         rincian = f"  {detail['qty']} x {utils.format_rupiah(detail['harga_jual'])}"
@@ -80,7 +80,7 @@ def _pilih_id(tabel, label):
 def _isi_keranjang(id_kategori_penjualan):
     """Mengisi keranjang {id_barang: qty} sampai pengguna mengetik 0."""
     keranjang = {}
-    daftar = barang_core.tampil_aktif()
+    daftar = Barang_core.tampil_aktif()
     kolom = [
         ("ID", "id"),
         ("Nama Barang", "nama_barang"),
@@ -102,7 +102,7 @@ def _isi_keranjang(id_kategori_penjualan):
             print("[!] " + kesalahan)
             continue
         keranjang = sementara
-        barang = barang_core.cari_by_id(id_barang)
+        barang = Barang_core.cari_by_id(id_barang)
         print(f"[+] {barang['nama_barang']} x{keranjang[id_barang]} masuk keranjang.")
 
 

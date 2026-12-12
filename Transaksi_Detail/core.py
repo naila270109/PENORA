@@ -1,6 +1,6 @@
 """Modul transaksi_detail - core.py: barang yang dibeli di tiap transaksi."""
 import utils
-from Barang import core as barang_core
+from Barang import core as Barang_core
 
 TABEL = "transaksi_detail"
 
@@ -43,7 +43,7 @@ def siapkan_item(id_kategori_penjualan, id_barang, qty):
     """
     if qty <= 0:
         return None, "Jumlah harus lebih dari 0."
-    barang = barang_core.cari_by_id(id_barang)
+    barang = Barang_core.cari_by_id(id_barang)
     if barang is None:
         return None, f"Barang dengan ID {id_barang} tidak ditemukan."
     if not barang["active"]:
@@ -57,7 +57,7 @@ def siapkan_item(id_kategori_penjualan, id_barang, qty):
 
 def simpan_item(id_transaksi, item):
     """Menyimpan satu baris detail dan mengurangi stok barang."""
-    berhasil, pesan = barang_core.kurangi_stok(item["id_barang"], item["qty"])
+    berhasil, pesan = Barang_core.kurangi_stok(item["id_barang"], item["qty"])
     if not berhasil:
         return False, pesan
     data = utils.muat(TABEL)
@@ -70,8 +70,8 @@ def simpan_item(id_transaksi, item):
 
 def _hitung_ulang_transaksi(id_transaksi):
     # Import di dalam fungsi untuk menghindari import melingkar dengan transaksi.core
-    from Transaksi import core as transaksi_core
-    transaksi_core.hitung_ulang(id_transaksi)
+    from Transaksi import core as Transaksi_core
+    Transaksi_core.hitung_ulang(id_transaksi)
 
 
 def tambah_item(id_transaksi, id_barang, qty):
@@ -101,9 +101,9 @@ def ubah_qty(id_detail, qty_baru):
         if baris["id"] == id_detail:
             selisih = qty_baru - baris["qty"]
             if selisih > 0:
-                berhasil, pesan = barang_core.kurangi_stok(baris["id_barang"], selisih)
+                berhasil, pesan = Barang_core.kurangi_stok(baris["id_barang"], selisih)
             elif selisih < 0:
-                berhasil, pesan = barang_core.tambah_stok(baris["id_barang"], -selisih)
+                berhasil, pesan = Barang_core.tambah_stok(baris["id_barang"], -selisih)
             else:
                 return True, "Jumlah tidak berubah."
             if not berhasil:
@@ -123,7 +123,7 @@ def hapus_item(id_detail):
         return False, "ID detail tidak ditemukan."
     if len(tampil_by_transaksi(detail["id_transaksi"])) == 1:
         return False, "Ini barang terakhir di transaksi. Hapus seluruh transaksinya saja."
-    barang_core.tambah_stok(detail["id_barang"], detail["qty"])
+    Barang_core.tambah_stok(detail["id_barang"], detail["qty"])
     data = [d for d in utils.muat(TABEL) if d["id"] != id_detail]
     utils.simpan(TABEL, data)
     _hitung_ulang_transaksi(detail["id_transaksi"])
@@ -133,6 +133,6 @@ def hapus_item(id_detail):
 def hapus_semua_by_transaksi(id_transaksi):
     """Dipakai saat transaksi dibatalkan: stok semua barang dikembalikan."""
     for detail in tampil_by_transaksi(id_transaksi):
-        barang_core.tambah_stok(detail["id_barang"], detail["qty"])
+        Barang_core.tambah_stok(detail["id_barang"], detail["qty"])
     data = [d for d in utils.muat(TABEL) if d["id_transaksi"] != id_transaksi]
     utils.simpan(TABEL, data)
