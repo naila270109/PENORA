@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "id_transaksi": 1,
+    "id_barang": 1,
+    "harga_jual": 3500,
+    "qty": 2,
+    "sub_total": 7000
+  },
+  {
+    "id": 2,
+    "id_transaksi": 1,
+    "id_barang": 2,
+    "harga_jual": 3000,
+    "qty": 2,
+    "sub_total": 6000
+  },
+  {
+    "id": 3,
+    "id_transaksi": 1,
+    "id_barang": 4,
+    "harga_jual": 2000,
+    "qty": 1,
+    "sub_total": 2000
+  },
+  {
+    "id": 4,
+    "id_transaksi": 2,
+    "id_barang": 5,
+    "harga_jual": 52000,
+    "qty": 2,
+    "sub_total": 104000
+  },
+  {
+    "id": 5,
+    "id_transaksi": 3,
+    "id_barang": 6,
+    "harga_jual": 22000,
+    "qty": 1,
+    "sub_total": 22000
+  },
+  {
+    "id": 6,
+    "id_transaksi": 3,
+    "id_barang": 7,
+    "harga_jual": 5500,
+    "qty": 2,
+    "sub_total": 11000
+  },
+  {
+    "id": 7,
+    "id_transaksi": 4,
+    "id_barang": 1,
+    "harga_jual": 3500,
+    "qty": 40,
+    "sub_total": 140000
+  },
+  {
+    "id": 8,
+    "id_transaksi": 4,
+    "id_barang": 3,
+    "harga_jual": 4000,
+    "qty": 20,
+    "sub_total": 80000
+  },
+  {
+    "id": 9,
+    "id_transaksi": 4,
+    "id_barang": 9,
+    "harga_jual": 5000,
+    "qty": 10,
+    "sub_total": 50000
+  }
+]

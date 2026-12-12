@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "no_transaksi": "TR-BL-20261210-001",
+    "tanggal": "2026-12-10",
+    "waktu": "08:15",
+    "id_user": 2,
+    "id_kategori_penjualan": 1,
+    "total_transaksi": 15000,
+    "total_diskon": 0,
+    "total_bayar": 15000,
+    "id_metode_pembayaran": 1,
+    "uang": 50000,
+    "kembali": 35000,
+    "laba_kotor": 15000.0
+  },
+  {
+    "id": 2,
+    "no_transaksi": "TR-BL-20261210-002",
+    "tanggal": "2026-12-10",
+    "waktu": "09:40",
+    "id_user": 2,
+    "id_kategori_penjualan": 1,
+    "total_transaksi": 104000,
+    "total_diskon": 10400.0,
+    "total_bayar": 93600.0,
+    "id_metode_pembayaran": 1,
+    "uang": 100000,
+    "kembali": 6400.0,
+    "laba_kotor": 93600.0
+  },
+  {
+    "id": 3,
+    "no_transaksi": "TR-OL-20261210-003",
+    "tanggal": "2026-12-10",
+    "waktu": "13:05",
+    "id_user": 3,
+    "id_kategori_penjualan": 3,
+    "total_transaksi": 33000,
+    "total_diskon": 0,
+    "total_bayar": 33000,
+    "id_metode_pembayaran": 2,
+    "uang": 33000,
+    "kembali": 0,
+    "laba_kotor": 32769.0
+  },
+  {
+    "id": 4,
+    "no_transaksi": "TR-GR-20261211-004",
+    "tanggal": "2026-12-11",
+    "waktu": "10:20",
+    "id_user": 3,
+    "id_kategori_penjualan": 2,
+    "total_transaksi": 270000,
+    "total_diskon": 27000.0,
+    "total_bayar": 243000.0,
+    "id_metode_pembayaran": 3,
+    "uang": 243000.0,
+    "kembali": 0.0,
+    "laba_kotor": 243000.0
+  }
+]

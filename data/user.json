@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "id_role": 1,
+    "username": "admin",
+    "password": "admin",
+    "nama": "Naila"
+  },
+  {
+    "id": 2,
+    "id_role": 2,
+    "username": "kasir01",
+    "password": "kasir01",
+    "nama": "Nabila"
+  },
+  {
+    "id": 3,
+    "id_role": 2,
+    "username": "kasir02",
+    "password": "kasir02",
+    "nama": "Aura"
+  }
+]

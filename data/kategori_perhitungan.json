@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "keterangan": "Harga Dasar"
+  },
+  {
+    "id": 2,
+    "keterangan": "Markup Channel"
+  },
+  {
+    "id": 3,
+    "keterangan": "Struk Diskon"
+  }
+]

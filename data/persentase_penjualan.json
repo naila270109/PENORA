@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "id_kategori_penjualan": 1,
+    "id_kategori_persentase": 1
+  },
+  {
+    "id": 2,
+    "id_kategori_penjualan": 1,
+    "id_kategori_persentase": 2
+  },
+  {
+    "id": 3,
+    "id_kategori_penjualan": 2,
+    "id_kategori_persentase": 1
+  },
+  {
+    "id": 4,
+    "id_kategori_penjualan": 2,
+    "id_kategori_persentase": 2
+  },
+  {
+    "id": 5,
+    "id_kategori_penjualan": 3,
+    "id_kategori_persentase": 1
+  },
+  {
+    "id": 6,
+    "id_kategori_penjualan": 3,
+    "id_kategori_persentase": 2
+  },
+  {
+    "id": 7,
+    "id_kategori_penjualan": 3,
+    "id_kategori_persentase": 3
+  }
+]

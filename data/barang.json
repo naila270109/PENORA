@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "id_kategori": 1,
+    "nama_barang": "Buku Tulis",
+    "deskripsi": "Buku tulis 36 lembar bergaris",
+    "satuan": "pcs",
+    "harga_dasar": 3500,
+    "stok": 50,
+    "best_seller": true,
+    "active": true
+  },
+  {
+    "id": 2,
+    "id_kategori": 2,
+    "nama_barang": "Pulpen",
+    "deskripsi": "Pulpen 0.5 mm tinta hitam dan halus",
+    "satuan": "pcs",
+    "harga_dasar": 3000,
+    "stok": 40,
+    "best_seller": true,
+    "active": true
+  },
+  {
+    "id": 3,
+    "id_kategori": 2,
+    "nama_barang": "Pensil 2B",
+    "deskripsi": "Pensil 2B anti patah",
+    "satuan": "pcs",
+    "harga_dasar": 4000,
+    "stok": 40,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 4,
+    "id_kategori": 2,
+    "nama_barang": "Penghapus",
+    "deskripsi": "Penghapus pensil mudah dibersihkan",
+    "satuan": "pcs",
+    "harga_dasar": 2000,
+    "stok": 30,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 5,
+    "id_kategori": 1,
+    "nama_barang": "Kertas HVS A4 (1 rim)",
+    "deskripsi": "Kertas HVS A4 70 gram isi 500 lembar",
+    "satuan": "rim",
+    "harga_dasar": 52000,
+    "stok": 10,
+    "best_seller": true,
+    "active": true
+  },
+  {
+    "id": 6,
+    "id_kategori": 3,
+    "nama_barang": "Krayon 12 Warna",
+    "deskripsi": "Krayon anak 12 warna",
+    "satuan": "set",
+    "harga_dasar": 20000,
+    "stok": 15,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 7,
+    "id_kategori": 3,
+    "nama_barang": "Penggaris 30 cm",
+    "deskripsi": "Penggaris plastik panjang 30 cm",
+    "satuan": "pcs",
+    "harga_dasar": 5000,
+    "stok": 25,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 8,
+    "id_kategori": 4,
+    "nama_barang": "Tempat Pensil Anak Perempuan",
+    "deskripsi": "Tempat pensil anak perempuan resleting",
+    "satuan": "pcs",
+    "harga_dasar": 15000,
+    "stok": 12,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 9,
+    "id_kategori": 5,
+    "nama_barang": "Map Plastik",
+    "deskripsi": "Map plastik dokumen kancing",
+    "satuan": "pcs",
+    "harga_dasar": 5000,
+    "stok": 30,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 10,
+    "id_kategori": 5,
+    "nama_barang": "Pengokot Kertas Kecil",
+    "deskripsi": "Pengokot kertas kecil warna-warni",
+    "satuan": "pcs",
+    "harga_dasar": 15000,
+    "stok": 8,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 11,
+    "id_kategori": 6,
+    "nama_barang": "Kantong Plastik",
+    "deskripsi": "Kantong plastik untuk belanjaan",
+    "satuan": "pcs",
+    "harga_dasar": 200,
+    "stok": 200,
+    "best_seller": false,
+    "active": false
+  },
+  {
+    "id": 12,
+    "id_kategori": 1,
+    "nama_barang": "Binder A5",
+    "deskripsi": "Buku catatan binder A5 60 halaman",
+    "satuan": "pcs",
+    "harga_dasar": 36000,
+    "stok": 20,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 13,
+    "id_kategori": 3,
+    "nama_barang": "Cat Air 6 Warna",
+    "deskripsi": "Cat air lukis set 15 ml 6 warna",
+    "satuan": "set",
+    "harga_dasar": 45000,
+    "stok": 15,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 14,
+    "id_kategori": 4,
+    "nama_barang": "Tempat Pensil Anak Laki-laki",
+    "deskripsi": "Tempat pensil anak laki-laki magnet",
+    "satuan": "pcs",
+    "harga_dasar": 20000,
+    "stok": 12,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 15,
+    "id_kategori": 4,
+    "nama_barang": "Tas Sekolah Anak Laki-laki",
+    "deskripsi": "Tas sekolah anak laki-laki motif kudanil",
+    "satuan": "pcs",
+    "harga_dasar": 170000,
+    "stok": 5,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 16,
+    "id_kategori": 5,
+    "nama_barang": "Pembolong Kertas",
+    "deskripsi": "Pembolong kertas warna hitam",
+    "satuan": "pcs",
+    "harga_dasar": 25000,
+    "stok": 10,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 17,
+    "id_kategori": 6,
+    "nama_barang": "Tas Kertas",
+    "deskripsi": "Tas kertas ukuran 15 cm x 10 cm",
+    "satuan": "pcs",
+    "harga_dasar": 5000,
+    "stok": 50,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 18,
+    "id_kategori": 6,
+    "nama_barang": "Plastik Dokumen",
+    "deskripsi": "Plastik dokumen gulung",
+    "satuan": "gulung",
+    "harga_dasar": 15000,
+    "stok": 10,
+    "best_seller": false,
+    "active": true
+  },
+  {
+    "id": 19,
+    "id_kategori": 6,
+    "nama_barang": "Kertas Kado",
+    "deskripsi": "Kertas kado motif",
+    "satuan": "pcs",
+    "harga_dasar": 2000,
+    "stok": 40,
+    "best_seller": false,
+    "active": true
+  }
+]

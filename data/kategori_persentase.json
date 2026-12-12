@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "id_kategori_perhitungan": 1,
+    "kategori": "Target Profit",
+    "persen": 0
+  },
+  {
+    "id": 2,
+    "id_kategori_perhitungan": 1,
+    "kategori": "Biaya Operasional",
+    "persen": 0
+  },
+  {
+    "id": 3,
+    "id_kategori_perhitungan": 2,
+    "kategori": "Komisi Order Online",
+    "persen": 10
+  }
+]

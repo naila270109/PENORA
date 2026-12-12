@@ -1,0 +1,16 @@
+[
+  {
+    "tanggal": "2026-12-10",
+    "jumlah_transaksi": 3,
+    "total_penjualan": 141600.0,
+    "total_diskon": 10400.0,
+    "laba_kotor": 141369.0
+  },
+  {
+    "tanggal": "2026-12-11",
+    "jumlah_transaksi": 1,
+    "total_penjualan": 243000.0,
+    "total_diskon": 27000.0,
+    "laba_kotor": 243000.0
+  }
+]
