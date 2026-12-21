@@ -190,10 +190,17 @@ def menu_utama(pengguna):
             ("Batalkan transaksi", hapus_transaksi),
         ]
     while True:
-        nomor = utils.tampil_menu("Transaksi Penjualan", [teks for teks, _ in pilihan])
+        try:
+            nomor = utils.tampil_menu("Transaksi Penjualan", [teks for teks, _ in pilihan])
+        except (KeyboardInterrupt, EOFError):
+            print("\n[!] Input dihentikan, kembali ke menu sebelumnya.")
+            return
         if nomor == 0:
             return
         if 1 <= nomor <= len(pilihan):
-            pilihan[nomor - 1][1]()
+            try:
+                pilihan[nomor - 1][1]()
+            except (KeyboardInterrupt, EOFError):
+                print("\n[!] Dibatalkan, kembali ke menu.")
         else:
             print("[!] Pilihan tidak tersedia.")
