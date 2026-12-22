@@ -38,9 +38,12 @@ def hitung_diskon(total_transaksi):
     """Diskon struk: total > minimal_belanja mendapat diskon persen (aturan aktif)."""
     diskon_terbesar = 0
     for aturan in utils.muat("diskon"):
-        if aturan["active"] and total_transaksi > aturan["minimal_belanja"]:
-            nominal = total_transaksi * aturan["persen"] / 100
-            diskon_terbesar = max(diskon_terbesar, nominal)
+        try:
+            if aturan["active"] and total_transaksi > aturan["minimal_belanja"]:
+                nominal = total_transaksi * aturan["persen"] / 100
+                diskon_terbesar = max(diskon_terbesar, nominal)
+        except (KeyError, TypeError):
+            print("[!] Aturan diskon tidak lengkap, dilewati.")
     return round(diskon_terbesar, 2)
 
 

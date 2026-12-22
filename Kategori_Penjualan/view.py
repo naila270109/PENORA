@@ -65,6 +65,11 @@ def menu_utama(pengguna=None):
         if nomor == 0:
             return
         if 1 <= nomor <= len(pilihan):
-            pilihan[nomor - 1][1]()
+            try:
+                pilihan[nomor - 1][1]()
+            except (KeyboardInterrupt, EOFError):
+                print("\n[!] Input dibatalkan, kembali ke menu.")
+            except (KeyError, TypeError, AttributeError):
+                print("[!] Struktur data tidak valid, periksa isi file JSON di folder data.")
         else:
             print("[!] Pilihan tidak tersedia.")

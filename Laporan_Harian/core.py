@@ -8,17 +8,26 @@ def susun_laporan():
     """Mengelompokkan transaksi per tanggal. Hasil: list dict urut tanggal."""
     per_tanggal = {}
     for transaksi in utils.muat("transaksi"):
-        rekap = per_tanggal.setdefault(transaksi["tanggal"], {
-            "tanggal": transaksi["tanggal"],
+        try:
+            tanggal = transaksi["tanggal"]
+            bayar = transaksi["total_bayar"]
+            diskon = transaksi["total_diskon"]
+            laba = transaksi["laba_kotor"]
+            sum((bayar, diskon, laba))  # memastikan ketiganya angka
+        except (KeyError, TypeError):
+            print(f"[!] Transaksi ID {transaksi.get('id', '?')} dilewati: data tidak lengkap.")
+            continue
+        rekap = per_tanggal.setdefault(tanggal, {
+            "tanggal": tanggal,
             "jumlah_transaksi": 0,
             "total_penjualan": 0,
             "total_diskon": 0,
             "laba_kotor": 0,
         })
         rekap["jumlah_transaksi"] += 1
-        rekap["total_penjualan"] += transaksi["total_bayar"]
-        rekap["total_diskon"] += transaksi["total_diskon"]
-        rekap["laba_kotor"] += transaksi["laba_kotor"]
+        rekap["total_penjualan"] += bayar
+        rekap["total_diskon"] += diskon
+        rekap["laba_kotor"] += laba
     laporan = []
     for tanggal in sorted(per_tanggal):
         rekap = per_tanggal[tanggal]
